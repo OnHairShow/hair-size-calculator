@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hair Size Calculator | OnHairShow</title>
+<meta name="description" content="Free wig cap size calculator. Convert head circumference between inches and centimeters.">
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;line-height:1.6}input,select,button{font-size:1rem;padding:.6rem;margin:.3rem 0}button{cursor:pointer}#result{font-weight:700;margin-top:1rem}</style></head>
+<body>
+<h1>Hair Size Calculator</h1>
+<p>Measure around your hairline, above your ears and around the back of your head. Enter the measurement to find your wig cap size.</p>
+<label>Head circumference <input id="v" type="number" step="0.1" min="0" placeholder="22.5"></label>
+<select id="u"><option value="in">inches</option><option value="cm">centimeters</option></select>
+<button onclick="calc()">Calculate</button>
+<p id="result" aria-live="polite"></p>
+<table><tr><th>Size</th><th>Inches</th><th>Centimeters</th></tr>
+<tr><td>Petite</td><td>Under 21</td><td>Under 53.3</td></tr>
+<tr><td>Average</td><td>21-22.5</td><td>53.3-57.2</td></tr>
+<tr><td>Large</td><td>Over 22.5</td><td>Over 57.2</td></tr></table>
+<p>By <a href="https://github.com/OnHairShow">OnHairShow</a>. Sizes vary by brand; always check the product size chart.</p>
+<script>
+function calc(){var v=parseFloat(document.getElementById('v').value),u=document.getElementById('u').value,r=document.getElementById('result');if(!v||v<=0){r.textContent='Please enter a valid measurement.';return;}var inches=u==='cm'?v/2.54:v,cm=u==='cm'?v:v*2.54,size=inches<21?'Petite':inches<=22.5?'Average':'Large';r.textContent='Your size: '+size+' ('+inches.toFixed(2)+' in / '+cm.toFixed(1)+' cm)';}
+</script>
+</body></html>
