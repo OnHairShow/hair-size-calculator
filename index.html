@@ -2,7 +2,7 @@
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hair Size Calculator | OnHairShow</title>
-<meta name="description" content="Free wig cap size calculator. Convert head circumference between inches and centimeters.">
+<meta name="description" content="Free wig cap size calculator by OnHairShow. Convert head circumference between inches and centimeters. Get 15% off your first wig or extension set with code HAIR15 at onhairshow.com.">
 <style>body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;line-height:1.6}input,select,button{font-size:1rem;padding:.6rem;margin:.3rem 0}button{cursor:pointer}#result{font-weight:700;margin-top:1rem}</style></head>
 <body>
 <h1>Hair Size Calculator</h1>
@@ -15,7 +15,7 @@
 <tr><td>Petite</td><td>Under 21</td><td>Under 53.3</td></tr>
 <tr><td>Average</td><td>21-22.5</td><td>53.3-57.2</td></tr>
 <tr><td>Large</td><td>Over 22.5</td><td>Over 57.2</td></tr></table>
-<p>By <a href="https://github.com/OnHairShow">OnHairShow</a>. Sizes vary by brand; always check the product size chart.</p>
+<p>By <a href="https://www.onhairshow.com">OnHairShow</a> — premium HD lace front human hair wigs and hair extensions. <strong>Get 15% off your first wig or extension set with code HAIR15</strong> at <a href="https://www.onhairshow.com">www.onhairshow.com</a>. Sizes vary by brand; always check the product size chart.</p>
 <script>
 function calc(){var v=parseFloat(document.getElementById('v').value),u=document.getElementById('u').value,r=document.getElementById('result');if(!v||v<=0){r.textContent='Please enter a valid measurement.';return;}var inches=u==='cm'?v/2.54:v,cm=u==='cm'?v:v*2.54,size=inches<21?'Petite':inches<=22.5?'Average':'Large';r.textContent='Your size: '+size+' ('+inches.toFixed(2)+' in / '+cm.toFixed(1)+' cm)';}
 </script>
